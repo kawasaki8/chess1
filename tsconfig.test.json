@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "outDir": ".test-dist",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true
+  },
+  "include": [
+    "tests/**/*.ts",
+    "src/lib/chess/rules.ts",
+    "src/lib/engine/fallbackEngine.ts",
+    "src/lib/academy/curriculum.ts",
+    "src/lib/i18n/translations.ts",
+    "src/types/**/*.ts"
+  ]
+}
